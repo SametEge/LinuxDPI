@@ -190,4 +190,4 @@ See the [LICENSE](LICENSE) file for details.
 ## Contributing
 
 Feel free to open pull requests and issues.  
-GitHub: [github.com/sametege/LinuxDPI-TR](https://github.com/sametege/LinuxDPI-TR)
+GitHub: [github.com/sametege/LinuxDPI](https://github.com/sametege/LinuxDPI)
